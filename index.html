@@ -100,6 +100,7 @@
             color: #fff;
             background: linear-gradient(135deg, #fff 0%, var(--accent-teal) 100%);
             -webkit-background-clip: text;
+            background-clip: text;
             -webkit-text-fill-color: transparent;
             letter-spacing: -0.5px;
         }
@@ -215,16 +216,28 @@
             font-weight: 500;
             background: linear-gradient(135deg, var(--accent-teal) 0%, var(--accent-purple) 100%);
             -webkit-background-clip: text;
+            background-clip: text;
             -webkit-text-fill-color: transparent;
             margin-bottom: 1.5rem;
         }
 
         .bio {
-            max-width: 680px;
+            max-width: 720px;
             margin: 0 auto 2.5rem auto;
-            font-size: 1.1rem;
+            font-size: 1.05rem;
             color: var(--text-secondary);
             font-weight: 400;
+            line-height: 1.75;
+        }
+
+        .bio p {
+            margin-bottom: 1rem;
+        }
+
+        .bio p:last-child {
+            margin-bottom: 0;
+            color: var(--text-primary);
+            font-weight: 500;
         }
 
         /* Software Icons Grid */
@@ -610,16 +623,30 @@
         <section id="hero">
             <div class="profile-img-container">
                 <div class="profile-img-glow"></div>
-                <img src="https://lh3.googleusercontent.com/d/1MSOqRLaZ0F15Ib5wE-nLziQlskhpXsH7" alt="Your Profile"
+                <img src="profile.jpg" alt="Meer Mohammad Soomro"
                     class="profile-img">
             </div>
             <h1>Meer Mohammad Soomro</h1>
             <h2 class="subtitle">Professional Video Editor</h2>
-            <p class="bio">
-                Hi, I’m Meer Mohammad Soomro, a professional Video Editor specializing in transforming raw footage into
-                high-impact marketing content. I help businesses enhance their brand presence, engage their audience,
-                and drive measurable sales through compelling, conversion-focused videos.
-            </p>
+            <div class="bio">
+                <p>
+                    Hi, I'm Meer Mohammad Soomro — a passionate Creative Video Editor specializing in UGC Ads, VSLs,
+                    Commercials, Product Advertisements, and AI-powered video content.
+                </p>
+                <p>
+                    I help brands and businesses transform ideas, raw footage, and creative concepts into visually
+                    compelling videos that capture attention, tell powerful stories, and connect with their target
+                    audience.
+                </p>
+                <p>
+                    With a focus on creative storytelling, engaging visuals, smooth transitions, and modern editing
+                    techniques, I create content that not only looks professional but is designed to boost engagement,
+                    strengthen brand identity, and drive conversions.
+                </p>
+                <p>
+                    My mission is simple: Turn creative ideas into impactful videos that make brands stand out.
+                </p>
+            </div>
 
             <div class="software-badges">
                 <img title="Adobe Premiere Pro"
@@ -634,7 +661,9 @@
                     src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/68/5d/fd685d32-fb2f-335b-eeb4-f58523b326fc/AppIcon.png/230x0w.webp"
                     alt="CapCut">
             </div>
-            <section id="Ai-Videos" class="portfolio-section">
+        </section>
+
+        <section id="Ai-Videos" class="portfolio-section">
                 <h2 class="section-title">AI Avatar Videos</h2>
                 <div class="project-grid vertical-grid">
                     <div class="project-card">
